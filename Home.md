@@ -4,6 +4,6 @@ The syntax of the language is meant to closely parallel the text on Blockly code
 
 <ul>
   <li>[[Math|math]]</li>
-  <li>[[Text|home]]</li>
+  <li>[[Text|text]]</li>
   <li>[[Variables|variables]]</li>
 </ul>
