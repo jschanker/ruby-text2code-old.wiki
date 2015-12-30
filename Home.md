@@ -3,7 +3,7 @@
 The syntax of the language is meant to closely parallel the text on Blockly code blocks from the Code Generator Demo located at https://blockly-demo.appspot.com/static/demos/code/index.html
 
 <ul>
-  <li>[[Math|math]]</li>
-  <li>[[Text|text]]</li>
-  <li>[[Variables|variables]]</li>
+  <li>[[Math|Math]]</li>
+  <li>[[Text|Text]]</li>
+  <li>[[Variables|Variables]]</li>
 </ul>
